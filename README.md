@@ -28,7 +28,7 @@ infrastructure: Supabase · PostgreSQL · Docker · Linux
  
 
 `shane@ixtj:~$ ping shane`  
-| | |
+| Channel | Link |
 |:--|:--|
 | Email | [Say hello](mailto:shane@ixtj.dev) |
 | Discord | [Distract me](https://discord.com/users/282791006112448514) |
